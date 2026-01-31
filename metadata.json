@@ -1,6 +1,6 @@
 {
-  "name": "StudentTrack",
-  "description": "A comprehensive student management system featuring AI-powered attendance via voice/text commands and automated payment reminders.",
+  "name": "StudentTrack Pro",
+  "description": "High-accuracy student management system with AI attendance, sharp professional UI, and detailed academic reporting.",
   "requestFramePermissions": [
     "microphone"
   ]
