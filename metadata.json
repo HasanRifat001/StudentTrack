@@ -1,0 +1,7 @@
+{
+  "name": "StudentTrack",
+  "description": "A comprehensive student management system featuring AI-powered attendance via voice/text commands and automated payment reminders.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
